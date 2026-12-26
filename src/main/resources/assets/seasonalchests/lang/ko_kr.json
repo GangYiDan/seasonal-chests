@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "계절 상자",
+  "seasonalchests.screen.title": "상자 외형",
+  "seasonalchests.screen.current": "현재: %s",
+  "seasonalchests.variant.vanilla": "일반 상자(바닐라)",
+  "seasonalchests.variant.christmas": "크리스마스 · 빨강과 금색",
+  "seasonalchests.variant.halloween": "할로윈 · 주황과 검정",
+  "seasonalchests.variant.cny": "설날 · 빨강과 금색",
+  "seasonalchests.variant.valentine": "발렌타인 · 분홍과 흰색",
+  "seasonalchests.variant.spring": "봄 · 벚꽃",
+  "seasonalchests.variant.summer": "여름 · 바다색",
+  "seasonalchests.variant.autumn": "가을 · 단풍색",
+  "seasonalchests.variant.winter": "겨울 · 눈",
+  "seasonalchests.button.vanilla_reset": "일반 상자로 복원",
+  "seasonalchests.button.current_reset": "오늘의 축제 상자로 복원",
+  "seasonalchests.button.done": "완료"
+}
