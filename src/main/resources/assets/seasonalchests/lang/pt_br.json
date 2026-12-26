@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Baús sazonais",
+  "seasonalchests.screen.title": "Aparência do baú",
+  "seasonalchests.screen.current": "Atual: %s",
+  "seasonalchests.variant.vanilla": "Baú comum (vanilla)",
+  "seasonalchests.variant.christmas": "Natal · vermelho e dourado",
+  "seasonalchests.variant.halloween": "Halloween · laranja e preto",
+  "seasonalchests.variant.cny": "Ano-Novo lunar · vermelho e dourado",
+  "seasonalchests.variant.valentine": "Dia dos Namorados · rosa e branco",
+  "seasonalchests.variant.spring": "Primavera · cerejeira",
+  "seasonalchests.variant.summer": "Verão · azul oceano",
+  "seasonalchests.variant.autumn": "Outono · laranja de bordo",
+  "seasonalchests.variant.winter": "Inverno · geada",
+  "seasonalchests.button.vanilla_reset": "Voltar ao baú comum",
+  "seasonalchests.button.current_reset": "Voltar ao baú do festival atual",
+  "seasonalchests.button.done": "Concluído"
+}
