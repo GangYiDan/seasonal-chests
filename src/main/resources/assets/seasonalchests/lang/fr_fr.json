@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Coffres saisonniers",
+  "seasonalchests.screen.title": "Apparence du coffre",
+  "seasonalchests.screen.current": "Actuel : %s",
+  "seasonalchests.variant.vanilla": "Coffre normal (vanilla)",
+  "seasonalchests.variant.christmas": "Noël · rouge et or",
+  "seasonalchests.variant.halloween": "Halloween · orange et noir",
+  "seasonalchests.variant.cny": "Nouvel An lunaire · rouge et or",
+  "seasonalchests.variant.valentine": "Saint-Valentin · rose et blanc",
+  "seasonalchests.variant.spring": "Printemps · cerisier",
+  "seasonalchests.variant.summer": "Été · bleu océan",
+  "seasonalchests.variant.autumn": "Automne · orange d'érable",
+  "seasonalchests.variant.winter": "Hiver · givre",
+  "seasonalchests.button.vanilla_reset": "Revenir au coffre normal",
+  "seasonalchests.button.current_reset": "Revenir au coffre du jour",
+  "seasonalchests.button.done": "Terminé"
+}
