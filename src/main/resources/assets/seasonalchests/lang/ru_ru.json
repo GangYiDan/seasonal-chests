@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Сезонные сундуки",
+  "seasonalchests.screen.title": "Внешний вид сундука",
+  "seasonalchests.screen.current": "Сейчас: %s",
+  "seasonalchests.variant.vanilla": "Обычный сундук (ваниль)",
+  "seasonalchests.variant.christmas": "Рождество · красный и золотой",
+  "seasonalchests.variant.halloween": "Хэллоуин · оранжевый и чёрный",
+  "seasonalchests.variant.cny": "Лунный Новый год · красный и золотой",
+  "seasonalchests.variant.valentine": "День святого Валентина · розовый и белый",
+  "seasonalchests.variant.spring": "Весна · сакура",
+  "seasonalchests.variant.summer": "Лето · морской синий",
+  "seasonalchests.variant.autumn": "Осень · кленовый оранжевый",
+  "seasonalchests.variant.winter": "Зима · иней",
+  "seasonalchests.button.vanilla_reset": "Сбросить к обычному сундуку",
+  "seasonalchests.button.current_reset": "Сбросить к сундуку текущего праздника",
+  "seasonalchests.button.done": "Готово"
+}
