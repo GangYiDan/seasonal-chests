@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "季節のチェスト",
+  "seasonalchests.screen.title": "チェストの外観",
+  "seasonalchests.screen.current": "現在：%s",
+  "seasonalchests.variant.vanilla": "普通のチェスト（バニラ）",
+  "seasonalchests.variant.christmas": "クリスマス · 赤と金",
+  "seasonalchests.variant.halloween": "ハロウィン · オレンジと黒",
+  "seasonalchests.variant.cny": "旧正月 · 赤と金",
+  "seasonalchests.variant.valentine": "バレンタイン · ピンクと白",
+  "seasonalchests.variant.spring": "春 · 桜",
+  "seasonalchests.variant.summer": "夏 · 海の青",
+  "seasonalchests.variant.autumn": "秋 · 楓の橙",
+  "seasonalchests.variant.winter": "冬 · 雪",
+  "seasonalchests.button.vanilla_reset": "普通のチェストに戻す",
+  "seasonalchests.button.current_reset": "今日の祭日の見た目に戻す",
+  "seasonalchests.button.done": "完了"
+}
