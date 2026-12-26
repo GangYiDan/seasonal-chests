@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "seasonalchests",
+  "version": "1.0.0",
+  "name": "Seasonal Chests",
+  "description": "Automatically turns chests and double chests (including their item icons) into festival gift boxes based on your system date: Halloween, Lunar New Year, Valentine's, Christmas and the four seasons. Pick any look from the pause menu, with one-click resets to a plain chest or to today's festival. UI text follows the game language.",
+  "authors": [
+    "GangYiDan"
+  ],
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "jikui.seasonalchests.SeasonalChestsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "26.3",
+    "fabric-screen-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}
