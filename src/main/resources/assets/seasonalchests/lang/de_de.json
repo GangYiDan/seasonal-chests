@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Saisonale Truhen",
+  "seasonalchests.screen.title": "Truhen-Aussehen",
+  "seasonalchests.screen.current": "Aktuell: %s",
+  "seasonalchests.variant.vanilla": "Normale Truhe (Vanilla)",
+  "seasonalchests.variant.christmas": "Weihnachten · Rot und Gold",
+  "seasonalchests.variant.halloween": "Halloween · Orange und Schwarz",
+  "seasonalchests.variant.cny": "Mondneujahr · Rot und Gold",
+  "seasonalchests.variant.valentine": "Valentinstag · Rosa und Weiß",
+  "seasonalchests.variant.spring": "Frühling · Kirschblüte",
+  "seasonalchests.variant.summer": "Sommer · Ozeanblau",
+  "seasonalchests.variant.autumn": "Herbst · Ahornorange",
+  "seasonalchests.variant.winter": "Winter · Frost",
+  "seasonalchests.button.vanilla_reset": "Zur normalen Truhe zurücksetzen",
+  "seasonalchests.button.current_reset": "Zur heutigen Festtags-Truhe zurücksetzen",
+  "seasonalchests.button.done": "Fertig"
+}
