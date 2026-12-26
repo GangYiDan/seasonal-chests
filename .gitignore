@@ -1,0 +1,17 @@
+# Build output
+build/
+out/
+classes/
+stage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime pack the mod writes into .minecraft/resourcepacks
+SeasonalChests/
