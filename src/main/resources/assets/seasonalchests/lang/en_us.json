@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Seasonal Chests",
+  "seasonalchests.screen.title": "Chest Appearance",
+  "seasonalchests.screen.current": "Current: %s",
+  "seasonalchests.variant.vanilla": "Plain chest (vanilla)",
+  "seasonalchests.variant.christmas": "Christmas · red & gold",
+  "seasonalchests.variant.halloween": "Halloween · orange & black",
+  "seasonalchests.variant.cny": "Lunar New Year · red & gold",
+  "seasonalchests.variant.valentine": "Valentine · pink & white",
+  "seasonalchests.variant.spring": "Spring · cherry blossom",
+  "seasonalchests.variant.summer": "Summer · ocean blue",
+  "seasonalchests.variant.autumn": "Autumn · maple orange",
+  "seasonalchests.variant.winter": "Winter · frost",
+  "seasonalchests.button.vanilla_reset": "Reset to plain chest",
+  "seasonalchests.button.current_reset": "Reset to today's festival",
+  "seasonalchests.button.done": "Done"
+}
