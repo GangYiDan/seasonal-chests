@@ -1,6 +1,10 @@
 # Seasonal Chests
 
+<img src="https://github.com/GangYiDan/seasonal-chests/releases/download/v1.0.0/seasonal-chests-icon-512.png" width="200" alt="Seasonal Chests icon">
+
 Date-aware festive chest skins for **Minecraft 26.3** (Fabric, client-side).
+
+**[Download the latest release](https://github.com/GangYiDan/seasonal-chests/releases/latest)** · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/seasonal-chests)
 
 On every launch the mod reads your system date and swaps the chest textures for whichever festival or season is nearby: a red-and-gold present for Christmas, orange-and-black for Halloween, red-and-gold for Lunar New Year, pink-and-white for Valentine's, and cherry-blossom, ocean-blue, maple-orange or frost palettes for spring, summer, autumn and winter. Single chests, double chests (both halves stay aligned), trapped chests and the chest icons in your inventory and hand all change together.
 
@@ -47,6 +51,8 @@ UI text uses vanilla translation keys with bundled `zh_cn`, `zh_tw`, `en_us`, `j
 按 ESC 打开暂停菜单，点「四季箱子」可手动挑九种外观，下方还有两个复原按钮：还原为原版完整箱子、按当天日期重新匹配。手动选择会写进 `config/seasonalchests.txt`。
 
 界面文字全部走原版语言系统，内置十种语言。
+
+**[下载最新版本](https://github.com/GangYiDan/seasonal-chests/releases/latest)** · [CurseForge 项目页](https://www.curseforge.com/minecraft/mc-mods/seasonal-chests)
 
 ## License
 
