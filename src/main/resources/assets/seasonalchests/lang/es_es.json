@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "Cofres de temporada",
+  "seasonalchests.screen.title": "Aspecto del cofre",
+  "seasonalchests.screen.current": "Actual: %s",
+  "seasonalchests.variant.vanilla": "Cofre normal (vanilla)",
+  "seasonalchests.variant.christmas": "Navidad · rojo y dorado",
+  "seasonalchests.variant.halloween": "Halloween · naranja y negro",
+  "seasonalchests.variant.cny": "Año Nuevo lunar · rojo y dorado",
+  "seasonalchests.variant.valentine": "San Valentín · rosa y blanco",
+  "seasonalchests.variant.spring": "Primavera · cerezo",
+  "seasonalchests.variant.summer": "Verano · azul océano",
+  "seasonalchests.variant.autumn": "Otoño · naranja de arce",
+  "seasonalchests.variant.winter": "Invierno · escarcha",
+  "seasonalchests.button.vanilla_reset": "Restablecer al cofre normal",
+  "seasonalchests.button.current_reset": "Restablecer al cofre del día",
+  "seasonalchests.button.done": "Hecho"
+}
