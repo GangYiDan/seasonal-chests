@@ -1,0 +1,17 @@
+{
+  "seasonalchests.pause_button": "四季箱子",
+  "seasonalchests.screen.title": "箱子外觀",
+  "seasonalchests.screen.current": "目前：%s",
+  "seasonalchests.variant.vanilla": "完整箱子（原版）",
+  "seasonalchests.variant.christmas": "聖誕 · 紅綠金",
+  "seasonalchests.variant.halloween": "萬聖節 · 橙黑",
+  "seasonalchests.variant.cny": "農曆新年 · 紅金",
+  "seasonalchests.variant.valentine": "情人節 · 粉白",
+  "seasonalchests.variant.spring": "春季 · 樱花",
+  "seasonalchests.variant.summer": "夏季 · 海藍",
+  "seasonalchests.variant.autumn": "秋季 · 楓橙",
+  "seasonalchests.variant.winter": "冬季 · 冰雪",
+  "seasonalchests.button.vanilla_reset": "復原為完整箱子",
+  "seasonalchests.button.current_reset": "復原為目前節日箱子",
+  "seasonalchests.button.done": "完成"
+}
